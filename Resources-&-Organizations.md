@@ -2,4 +2,4 @@
 
 [It's On Us](http://www.itsonus.org/) - National campaign to end sexual assault, particularly focusing on college campuses.
 
-[Ultraviolet[(https://weareultraviolet.org/) - Platform for online campaigns for women's equality
+[Ultraviolet](https://weareultraviolet.org/) - Platform for online campaigns for women's equality

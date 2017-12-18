@@ -4,4 +4,4 @@
 
 [Ultraviolet](https://weareultraviolet.org/) - Platform for online campaigns for women's equality
 
-[Callisto](https://www.projectcallisto.org/) - Sexual assault allegation escrow tool for college campuses, where claims are forwarded up to school admin
+[Callisto](https://www.projectcallisto.org/) - Sexual assault allegation escrow tool for college campuses, where claims are forwarded up to campus authorities

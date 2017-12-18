@@ -17,7 +17,7 @@ If there's adequate reason to believe that people are planning to bring a lawsui
 ### Collusion
 The idea that because plaintiffs talked that they colluded against the defendant isn't a highly likely possibility. Collusion is defined as "an agreement to defraud another or to do or obtain something forbidden by law." As long as the allegations weren't fabricated, then this shouldn't be relevant.
 
-Connecting these women is unlikely to hurt their case in this way.
+Connecting these women is unlikely to hurt their case in this way (unless it's through impeachment).
 
 ### Defamation
 Because of the Communications Decency Act, very little chance that Floodlight could be sued for defamatory content. It's unlikely though possible that the plaintiff could be sued. But truth is a complete defense to defamation.

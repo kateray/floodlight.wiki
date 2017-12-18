@@ -5,6 +5,6 @@ Read the [explanation post](https://medium.com/@kraykray/open-sourcing-a-design-
 ### This wiki:
 
 * [[User research findings so far|User research]]
-* [[Relevant legal considerations I've gathered|Legal things]]
+* [[Relevant legal considerations|Legal things]]
 * [[Information Escrow paper|Information Escrow]]
 * [[Other Groups|Resources and Organizations]]

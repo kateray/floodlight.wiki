@@ -1,3 +1,5 @@
+_Things I've learned through conversations. ***Not legal advice.***_
+
 ## _Concerns_
 
 ### Impeachment

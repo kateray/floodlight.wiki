@@ -5,3 +5,5 @@
 [Ultraviolet](https://weareultraviolet.org/) - Platform for online campaigns for women's equality
 
 [Callisto](https://www.projectcallisto.org/) - Sexual assault/harassment allegation escrow tool for college campuses, where matched claims are forwarded up to campus authorities
+
+[Good for POC](http://goodforpocin.tech/) - kind of a registry of tech companies and how they treat people of color, based on surveys submitted by PoC

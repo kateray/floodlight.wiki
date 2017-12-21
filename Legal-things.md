@@ -14,7 +14,7 @@ If the communications are happening over email, Floodlight doesn't have them so 
 If there's adequate reason to believe that people are planning to bring a lawsuit, and then they communicate over a logless chat, that could be considered a destruction of evidence, which is very bad. That judgement about whether they are planning to bring a lawsuit is subjective though, so emphasizing the therapeutic benefits of connecting over the legal possibilities could help.
 
 ### Forced Arbitration
-Forced arbitration clauses prevent survivors of sexual harassment from discussing the nature or basis of their complaint. If an employee’s contract or employee handbook includes a forced arbitration clause, the employee is likely to have signed away his or her right to a jury trial whether or not they are aware of the clause. Employees are far more likely to win cases that go to trial than cases that go through the arbitration process. 
+Forced arbitration clauses are typical in employment contracts, and forbid employees from talking about sexual harassment, not forming a 'class' or group, and forfeiting right to a jury trial.
 ([link](https://www.lgraham.senate.gov/public/index.cfm/press-releases?ID=CAF74791-2E1C-4026-8BD0-3774292BC858))
 
 ## _Less concerning_

@@ -15,7 +15,7 @@ If there's adequate reason to believe that people are planning to bring a lawsui
 
 ### Forced Arbitration
 Forced arbitration clauses prevent survivors of sexual harassment from discussing the nature or basis of their complaint. If an employee’s contract or employee handbook includes a forced arbitration clause, the employee is likely to have signed away his or her right to a jury trial whether or not they are aware of the clause. Employees are far more likely to win cases that go to trial than cases that go through the arbitration process. 
-(link)[https://www.lgraham.senate.gov/public/index.cfm/press-releases?ID=CAF74791-2E1C-4026-8BD0-3774292BC858]
+([link](https://www.lgraham.senate.gov/public/index.cfm/press-releases?ID=CAF74791-2E1C-4026-8BD0-3774292BC858))
 
 ## _Less concerning_
 

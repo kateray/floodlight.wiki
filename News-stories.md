@@ -10,3 +10,5 @@
 [38 women have come forward to accuse director James Toback of sexual harassment](http://www.latimes.com/entertainment/la-et-mn-james-toback-sexual-harassment-allegations-20171018-story.html) LA Times, Oct 2017
 
 [At least 3 women say Bush senior touched them inappropriately](http://www.cnn.com/2017/10/27/politics/george-hw-bush-touching-allegations/index.html) CNN, Oct 2017
+
+[Five women accuse journalist and 'Game Change' co-author Mark Halperin of sexual harassment](http://money.cnn.com/2017/10/25/media/mark-halperin-sexual-harassment-allegations/index.html?iid=EL) CNN, Oct 2017

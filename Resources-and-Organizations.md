@@ -9,3 +9,5 @@
 [Good for POC](http://goodforpocin.tech/) - kind of a registry of tech companies and how they treat people of color, based on surveys submitted by PoC
 
 [Time's Up](https://www.timesupnow.com/) - Letter & Legal Defense Fund provides subsidized legal support to those who have experienced sexual harassment, assault, or abuse in the workplace
+
+[All Voices](https://allvoices.co/) - website to help employees anonymously report harassment, bias and discrimination directly to their CEO or company board.

@@ -13,3 +13,5 @@
 [All Voices](https://allvoices.co/) - website to help employees anonymously report harassment, bias and discrimination directly to their CEO or company board.
 
 [Bravely](https://www.workbravely.com/) - third party coaching for employees
+
+[Kendr](https://www.kendr.com/)
